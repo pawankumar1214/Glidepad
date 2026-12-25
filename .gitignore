@@ -1,0 +1,16 @@
+.DS_Store
+*.app/
+*.dSYM/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+dist/
+node_modules/
+__pycache__/
+.venv/
+.env
+.env.*
+*.log
+*.zip
+*.bundle

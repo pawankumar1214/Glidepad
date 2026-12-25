@@ -1,0 +1,59 @@
+GLIDEPAD   /   1.0                                    APPLE SILICON • macOS 14+
+
+Glidepad adds controls to your MacBook trackpad while you hold a key.
+It runs in the menu bar. There is no charge, account or subscription.
+
+FIRST LAUNCH
+
+  1   Follow README.md to build and launch Glidepad from the project folder.
+      Finder may hide the .app extension. Look for the mint trackpad icon.
+
+  2   Click Open Accessibility. In System Settings → Privacy & Security →
+      Accessibility, enable Glidepad if you trust it. This is powerful access.
+      It lets the app keep the pointer steady, send shortcuts and move windows.
+      Only enable the copy you plan to use.
+
+  3   Open Practice. Hold the RIGHT Command key before touching the pad.
+      Slide one finger up the right edge. Look for Volume. Lift your finger,
+      then release the key. A circle in the center should show Mission Control.
+      Practice doesn't run the actions. Exit Practice to use them for real.
+
+  4   Close the settings window. Use the hand icon in the menu bar to reopen
+      it, pause controls or quit. Opening Glidepad again also shows settings.
+
+LOCAL BUILD
+
+  The local build requires Apple's Command Line Tools. Install them if needed
+  with xcode-select --install, then run /bin/zsh ./Build.command from this
+  repository. Keep Source beside Build.command. The script builds and verifies
+  a locally signed copy in your personal Applications folder and opens it.
+
+DEFAULT CONTROLS   /   Hold right ⌘, gesture with one finger, lift, then release
+
+  Left edge            Slide up or down to adjust display brightness
+  Right edge           Slide up or down to adjust volume
+  Bottom edge          Slide right or left to adjust keyboard illumination
+  Top row              Tap previous track, play/pause or next track
+  Circle               Mission Control
+  Check mark           Select an area to capture
+  M / V / Z            Mute / Spotlight / Undo
+  Center swipe         Left or right tiles the current window
+                       Up fills the screen. Down restores the last tiled window
+
+MAKE IT YOURS
+
+  Click an edge for direction and settings. Choose Custom pair to assign
+  a different action to each direction. Controls → Add app creates a layout
+  that takes effect whenever that app is in front. Try Brave, Visual Studio
+  Code or Microsoft Excel. Pick your browser or editor from Applications.
+
+  Shapes → Teach a shape learns a single stroke from three examples.
+  Start in the same place and draw in the same direction each time.
+  Practice on the displayed pad without permissions, or use the physical
+  trackpad after granting access. No key is needed when dragging the preview.
+
+  Settings lets you change the activation key, adjust sensitivity and edge
+  width, change the on-screen guide, export a backup, or enable login launch.
+
+  See README.md for troubleshooting, compatibility and privacy details.
+
