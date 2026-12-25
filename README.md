@@ -1,7 +1,5 @@
 # Glidepad for macOS
 
-Glidepad is a free, independent menu bar utility for Apple silicon Macs. It was designed around the public interactions shown on the [ZincWolf Trackpad product page](https://zincwolf.app/trackpad). This project uses its own code, icons and layout. It does not contain or modify ZincWolf software. There is no license check, subscription, updater or analytics service.
-
 ![Glidepad controls and trackpad layout](docs/controls.png)
 
 ## Quick start
